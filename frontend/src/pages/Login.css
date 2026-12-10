@@ -1,0 +1,147 @@
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 20% 20%, #15354a 0%, transparent 45%),
+    radial-gradient(ellipse at 80% 80%, #172448 0%, transparent 45%),
+    #0b1020;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: #121c30;
+  border: 1px solid #2a3952;
+  border-radius: 18px;
+  box-shadow: 0 25px 80px #00000055;
+  text-align: center;
+}
+
+.login-brand-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #13b8a6, #2563eb);
+  color: white;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.login-card h1 {
+  color: #f0f5ff;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.login-subtitle {
+  color: #8493aa;
+  font-size: 11px;
+  margin-top: 6px;
+  letter-spacing: 1px;
+}
+
+.login-heading {
+  margin: 35px 0 25px;
+  text-align: left;
+}
+
+.login-heading h2 {
+  color: #edf3ff;
+  font-size: 21px;
+}
+
+.login-heading p {
+  color: #8998ae;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.login-card label {
+  color: #c5d0e0;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 15px 0 8px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #34435c;
+  border-radius: 8px;
+  outline: none;
+  background: #0d1628;
+  color: white;
+  font-size: 13px;
+  transition: border-color 0.2s;
+}
+
+.login-card input:focus {
+  border-color: #25c8b1;
+}
+
+.login-card input::placeholder {
+  color: #63728a;
+}
+
+.login-card form button {
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #13b8a6, #168cbd);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.login-card form button:hover {
+  opacity: 0.88;
+}
+
+.login-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-error {
+  margin-top: 15px;
+  padding: 11px;
+  border: 1px solid #743c49;
+  border-radius: 8px;
+  background: #3b202c;
+  color: #ff9aa9;
+  font-size: 12px;
+}
+
+.login-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #29364b;
+  color: #8493aa;
+  font-size: 10px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 22px;
+  }
+}

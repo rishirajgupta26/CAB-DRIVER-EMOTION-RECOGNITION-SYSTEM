@@ -1,0 +1,2 @@
+Neutral Yaw: 2.13
+Neutral Pitch: -22.92
